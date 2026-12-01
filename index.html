@@ -103,10 +103,10 @@ document.addEventListener("click",function(e){
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "Comment se passe la visio découverte ?",
+   "name": "Comment se passe la 1ère mise en relation offerte ?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "30 minutes, offertes, avec un expert Haloways. Il regarde avec vous qui, dans les réseaux des membres, correspond aux clients que vous cherchez, vous montre comment se passe une rencontre, et vous dit franchement si Haloways convient à votre activité."
+    "text": "30 minutes en visio, offertes, avec un expert Haloways : inscrivez-vous et choisissez vos créneaux. Il regarde avec vous qui, dans les réseaux des membres, correspond aux clients que vous cherchez, vous montre comment se passe une rencontre, et vous dit franchement si Haloways convient à votre activité."
    }
   },
   {
@@ -114,7 +114,7 @@ document.addEventListener("click",function(e){
    "name": "Combien ça coûte ?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Le tarif vous est présenté pendant la visio découverte, une fois qu'on a vu ensemble ce qu'Haloways peut rapporter à votre activité. C'est un abonnement au mois, sans engagement de durée, et couvert par notre garantie."
+    "text": "Le tarif vous est présenté pendant votre 1ère mise en relation offerte, une fois qu'on a vu ensemble ce qu'Haloways peut rapporter à votre activité. C'est un abonnement au mois, sans engagement de durée, et couvert par notre garantie."
    }
   },
   {
@@ -642,6 +642,8 @@ nav::before{
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
 .faq-item.open .faq-a{max-height:500px}
 .faq-a p{padding:0 26px 24px;color:var(--t-mid);font-size:.96rem;line-height:1.7}
+.faq-a a{color:var(--gold);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.faq-a a:hover{color:#d9c06b}
 
 /* ── TESTIMONIALS ── */
 .testimonials{
@@ -1128,7 +1130,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
     <a class="nav-login" href="#wall">Témoignages</a>
     <span class="nav-sep"></span>
     <a class="nav-login" href="https://one.haloways.com/login">Se connecter</a>
-    <a class="nav-cta" data-demo="menu" href="https://one.haloways.com/demo?depuis=menu">1ère mise en relation offerte</a>
+    <a class="nav-cta" data-cta="menu" href="https://one.haloways.com/signup?depuis=menu">1ère mise en relation offerte</a>
   </div>
   <button class="burger" aria-label="Menu" onclick="document.getElementById('mobile-menu').classList.toggle('open');this.classList.toggle('open')"><span></span><span></span><span></span></button>
 </nav>
@@ -1137,7 +1139,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
   <a class="mobile-link" href="#garantie" onclick="closeMobileMenu()">Garantie</a>
   <a class="mobile-link" href="#wall" onclick="closeMobileMenu()">Témoignages</a>
   <a class="mobile-link" href="https://one.haloways.com/login" onclick="closeMobileMenu()">Se connecter</a>
-  <a class="mobile-cta" data-demo="menu_mobile" href="https://one.haloways.com/demo?depuis=menu_mobile">1ère mise en relation offerte</a>
+  <a class="mobile-cta" data-cta="menu_mobile" href="https://one.haloways.com/signup?depuis=menu_mobile">1ère mise en relation offerte</a>
 </div>
 
 <!-- HERO -->
@@ -1162,7 +1164,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
   <h1 class="hero-h1">Un client trouvé le premier mois, <br class="br-l"><em>et c'est garanti.</em></h1>
   <p class="hero-sub">Le seul club d'affaires qui vous garantit de trouver un client dès le 1<sup>er</sup>&nbsp;mois.</p>
   <div class="hero-actions">
-    <a class="btn-primary" data-demo="hero" href="https://one.haloways.com/demo?depuis=hero"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
+    <a class="btn-primary" data-cta="hero" href="https://one.haloways.com/signup?depuis=hero"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
     <a class="btn-visio" data-demo="hero_appel" href="https://one.haloways.com/demo?depuis=hero&amp;mode=appel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Réserver un appel découverte</a>
   </div>
   <p class="hero-note">Inscrivez-vous et choisissez vos créneaux, ou <span style="white-space:nowrap">parlez-en</span> d'abord avec un expert Haloways.</p>
@@ -1319,7 +1321,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
       <li><b>Sans justificatif</b><span>votre parole suffit</span></li>
       <li><b>Sans engagement</b><span>vous arrêtez quand vous voulez</span></li>
     </ul>
-    <a class="btn-primary" data-demo="garantie" href="https://one.haloways.com/demo?depuis=garantie"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
+    <a class="btn-primary" data-cta="garantie" href="https://one.haloways.com/signup?depuis=garantie"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
     <p class="garantie-note">La garantie s'applique une fois par personne.</p>
   </div>
 </section>
@@ -1369,7 +1371,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
       </div>
     </div>
     <div class="section-cta">
-      <a class="btn-primary" data-demo="comparatif" href="https://one.haloways.com/demo?depuis=comparatif"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
+      <a class="btn-primary" data-cta="comparatif" href="https://one.haloways.com/signup?depuis=comparatif"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
     </div>
   </div>
 </section>
@@ -1999,12 +2001,12 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
     </div>
     <div class="faq-list">
       <div class="faq-item">
-        <button class="faq-q">Comment se passe la visio découverte ?<span class="faq-icon"></span></button>
-        <div class="faq-a"><p>30 minutes, offertes, avec un expert Haloways (<a class="lien-visio" data-demo="faq_visio" href="https://one.haloways.com/demo?depuis=faq_visio">réserver un créneau</a>). Il regarde avec vous qui, dans les réseaux des membres, correspond aux clients que vous cherchez, vous montre comment se passe une rencontre, et vous dit franchement si Haloways convient à votre activité.</p></div>
+        <button class="faq-q">Comment se passe la 1ère mise en relation offerte ?<span class="faq-icon"></span></button>
+        <div class="faq-a"><p>30 minutes en visio, offertes, avec un expert Haloways : <a data-cta="faq_visio" href="https://one.haloways.com/signup?depuis=faq_visio">inscrivez-vous</a> et choisissez vos créneaux. Il regarde avec vous qui, dans les réseaux des membres, correspond aux clients que vous cherchez, vous montre comment se passe une rencontre, et vous dit franchement si Haloways convient à votre activité.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Combien ça coûte ?<span class="faq-icon"></span></button>
-        <div class="faq-a"><p>Le tarif vous est présenté pendant la visio découverte, une fois qu'on a vu ensemble ce qu'Haloways peut rapporter à votre activité. C'est un abonnement au mois, sans engagement de durée, et couvert par notre garantie.</p></div>
+        <div class="faq-a"><p>Le tarif vous est présenté pendant votre 1ère mise en relation offerte, une fois qu'on a vu ensemble ce qu'Haloways peut rapporter à votre activité. C'est un abonnement au mois, sans engagement de durée, et couvert par notre garantie.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Comment fonctionne la garantie ?<span class="faq-icon"></span></button>
@@ -2044,7 +2046,7 @@ body>*:not(.lines-bg):not(#splash):not(nav):not(#mobile-menu){position:relative;
   <h2 class="cta-title">Voyons qui vous pourriez rencontrer.</h2>
   <p class="cta-sub">Inscrivez-vous et accédez à une 1ère mise en relation offerte : 30 minutes en visio, pour voir qui, dans les réseaux des membres, correspond aux clients que vous cherchez.</p>
   <div class="cta-actions">
-    <a class="btn-primary" data-demo="fin_de_page" href="https://one.haloways.com/demo?depuis=fin_de_page"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
+    <a class="btn-primary" data-cta="fin_de_page" href="https://one.haloways.com/signup?depuis=fin_de_page"><span class="lib-long">Accéder à ma 1ère mise en relation offerte</span><span class="lib-court">1ère mise en relation offerte</span></a>
     <a class="btn-visio" data-demo="fin_de_page_appel" href="https://one.haloways.com/demo?depuis=fin_de_page&amp;mode=appel"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Réserver un appel découverte</a>
   </div>
 </section>
