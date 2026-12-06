@@ -363,7 +363,7 @@ ${recherche.length ? `<h2 id="fin-t">Ce que ${esc(prenom)} <em>recherche</em></h
 <aside class="pont" aria-label="Haloways">
 <button class="film" id="film" type="button" style="background-image:url(/video/haloways-affiche.jpg)" aria-label="Voir la présentation d'Haloways, 1 minute 30"><span class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg></span><span class="lib">Haloways en 1 min 30</span></button>
 <p>${pont}</p>
-<small>14 jours gratuits, puis dès 39 € par mois, sans engagement.</small>
+<small>14 jours gratuits, sans engagement.</small>
 <a class="btn" href="https://one.haloways.com/signup" data-cta="interview_fin">Commencer 14 jours gratuits</a>
 </aside>
 </div></section>
